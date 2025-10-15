@@ -1,0 +1,39 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+    <div class="row"> <!--New learning-->
+    <div class="col-8 offset-2"> <!--New learning-->
+    <h2 style="text-decoration: underline; font-style: italic; padding: 30px 50px 0px 50px;">Create new lisitng :</h2>
+    <form action="/listings" method="POST" style="padding: 0px 50px 0px 50px;">
+        <div class="mb-3">
+            <label for="title" class="form-label" style="font-weight: bold; letter-spacing: 1px;">Title</label>
+            <input type="text" name="listing[title]" class="form-control" placeholder="Enter title">
+        </div>
+        <div class="mb-3">
+            <label for="image" class="form-label" style="font-weight: bold; letter-spacing: 1px;">Image Url</label>
+            <input type="text" name="listing[image]" class="form-control" placeholder="Enter url">
+        </div>
+        <div class="mb-3">
+            <label for="description" class="form-label" style="font-weight: bold; letter-spacing: 1px;">Description</label>
+            <textarea rows="7" cols="40" class="form-control" name="listing[description]" placeholder="Enter description"></textarea>
+        </div>
+
+        <div class="row"> <!--New learning-->
+        <div class="mb-3 col-md-4">
+            <label for="price" class="form-label" style="font-weight: bold; letter-spacing: 1px;">Price</label>
+            <input type="number" name="listing[price]" class="form-control" placeholder="Enter price">
+        </div>
+        <div class="mb-3 col-md-8">
+            <label for="location" class="form-label" style="font-weight: bold; letter-spacing: 1px;">Location</label>
+            <input type="text" name="listing[location]" class="form-control" placeholder="Enter location">
+        </div>
+        </div>
+
+        <div class="mb-3">
+            <label for="country" class="form-label" style="font-weight: bold; letter-spacing: 1px;">Country</label>
+            <input type="text" name="listing[country]" class="form-control" placeholder="Enter country">
+        </div>
+        <button type="submit" class="btn btn-danger" style="margin-bottom: 20px; margin-left: 450px;">Save Lisitng</button>
+    </form>
+    </div>
+    </div>
+</body>

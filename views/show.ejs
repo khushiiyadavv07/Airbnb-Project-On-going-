@@ -1,0 +1,16 @@
+<% layout("/layouts/boilerplate") %>
+<body>
+    <h1><%=showlist.id%></h1>
+    <div id="card">
+        <p id="title"><%=showlist.title%></p>
+        <img src="<%=showlist.image.url%>" alt="<%=showlist.title%>">
+        <p id="desc"><%=showlist.description%></p>
+        <p id="price"><b>Price :</b>&#8377;<%=showlist.price.toLocaleString("en-IN")%></p>
+        <p id="location"><b>Location :</b><%=showlist.location%></p>
+        <p id="country"><b>Country :</b><%=showlist.country%></p>
+    </div>
+    <button type="submit" class="btn btn-secondary" id="edit"><a href="/listings/<%=showlist.id%>/edit">Edit Listing</a></button>
+    <form method="POST" action="/listings/<%=showlist.id%>?_method=DELETE">
+        <button class="btn btn-outline-danger" id="del">Delete</button>
+    </form>
+</body>

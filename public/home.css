@@ -1,0 +1,13 @@
+        button{
+            margin: 20px;
+        }
+        #title{
+            color: black;
+            text-decoration: none;
+        }
+        .li{
+            display: flex;
+        }
+        #title{
+            margin-right: 7px;
+        }

@@ -1,0 +1,38 @@
+        img{
+           height: 300px;
+           width: 407px;
+        }
+        #card{
+            margin:  20px 0 0 50px;
+            width: 410px;
+            height: 600px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+        #desc{
+            text-align: center;
+        }
+        #title{
+            margin-top: 5px;
+            font-size: 25px;
+            font-weight: bold;
+            font-style: italic;
+            text-align: center;
+        }
+        #price,#location,#country{
+           margin-left: 10px;
+        }
+        h1{
+            text-decoration: underline;
+            margin: 20px 0px 0px 20px;
+        }
+        a{
+            color: white;
+            text-decoration: none
+        }
+        #edit{
+            margin:20px 0 20px 50px;
+        }
+        #del{
+            margin:0px 0px 20px 50px;
+        }
